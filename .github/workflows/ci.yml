@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests, demo and chart
+        run: |
+          python3 -m unittest discover -s tests -v
+          chmod +x bin/ara1698
+          ./bin/ara1698 demo
+          ./bin/ara1698 lookup exemplo/terms.json
+          ./bin/ara1698 grafico /tmp/ara1698-grafico.svg
+          diff assets/grafico.svg /tmp/ara1698-grafico.svg
