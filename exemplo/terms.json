@@ -1,0 +1,47 @@
+[
+  {
+    "field": "Physics",
+    "en": "entropy",
+    "pt": "entropia",
+    "es": "entropía",
+    "definition_en": "Measure of disorder / unavailable energy",
+    "definition_pt": "Medida de desordem / energia indisponível",
+    "definition_es": "Medida del desorden / energía no disponible"
+  },
+  {
+    "field": "Biology",
+    "en": "photosynthesis",
+    "pt": "fotossíntese",
+    "es": "fotosíntesis",
+    "definition_en": "Plants convert light into chemical energy",
+    "definition_pt": "Plantas convertem luz em energia química",
+    "definition_es": "Las plantas convierten luz en energía química"
+  },
+  {
+    "field": "Chemistry",
+    "en": "catalyst",
+    "pt": "catalisador",
+    "es": "catalizador",
+    "definition_en": "Speeds a reaction without being consumed",
+    "definition_pt": "Acelera uma reação sem ser consumido",
+    "definition_es": "Acelera una reacción sin consumirse"
+  },
+  {
+    "field": "Earth",
+    "en": "watershed",
+    "pt": "bacia hidrográfica",
+    "es": "cuenca hidrográfica",
+    "definition_en": "Land draining into one river system",
+    "definition_pt": "Área que drena para um sistema fluvial",
+    "definition_es": "Territorio que drena a un sistema fluvial"
+  },
+  {
+    "field": "Computing",
+    "en": "algorithm",
+    "pt": "algoritmo",
+    "es": "algoritmo",
+    "definition_en": "Finite step-by-step procedure",
+    "definition_pt": "Procedimento finito passo a passo",
+    "definition_es": "Procedimiento finito paso a paso"
+  }
+]
